@@ -977,6 +977,7 @@ struct vk_device_struct {
     vk_pipeline pipeline_glu[GGML_GLU_OP_COUNT][3];
 
     vk_pipeline pipeline_silu_back_f32;
+    vk_pipeline pipeline_sigmoid_back_f32;
     vk_pipeline pipeline_soft_max_f32, pipeline_soft_max_f32_f16;
     vk_pipeline pipeline_soft_max_f32_wg512, pipeline_soft_max_f32_f16_wg512;
     vk_pipeline pipeline_soft_max_back_f32;
